@@ -1,26 +1,16 @@
 {
   "pnrs": {
     "surat-rings": {
-      "chart_prepared": true,
-      "checked_at": "2026-11-28T09:39:22.147360+00:00",
+      "chart_prepared": false,
+      "checked_at": "2026-12-16T13:02:05.328067+00:00",
       "confirmed": false,
-      "current_statuses": [
-        "CNF",
-        "CNF",
-        "CNF",
-        "CNF",
-        "RLWL  1",
-        "RLWL  2"
-      ],
+      "current_statuses": [],
       "pnr": "8454133569",
       "pnr_id": "surat-rings",
       "provider": "easemytrip",
-      "raw_summary": "Train 22451 BDTS CDG SF EXP | Chart: Chart Prepared | Current: CNF, CNF, CNF, CNF, RLWL  1, RLWL  2",
-      "waiting_numbers": [
-        1,
-        2
-      ]
+      "raw_summary": "Train None None | Chart: None | Current: NA",
+      "waiting_numbers": []
     }
   },
-  "updated_at": "2026-12-13T15:18:30.524008+00:00"
+  "updated_at": "2026-12-16T13:02:05.423521+00:00"
 }
