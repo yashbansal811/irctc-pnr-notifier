@@ -2,7 +2,7 @@
   "pnrs": {
     "surat-rings": {
       "chart_prepared": false,
-      "checked_at": "2026-12-16T13:02:05.328067+00:00",
+      "checked_at": "2026-12-19T07:16:48.912403+00:00",
       "confirmed": false,
       "current_statuses": [],
       "pnr": "8454133569",
@@ -12,5 +12,5 @@
       "waiting_numbers": []
     }
   },
-  "updated_at": "2026-12-16T13:02:05.423521+00:00"
+  "updated_at": "2026-12-19T07:16:48.912585+00:00"
 }
